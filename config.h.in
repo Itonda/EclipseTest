@@ -1,0 +1,2 @@
+#define Module1CTErrorFixes_VERSION_MAJOR @Module1CTErrorFixes_VERSION_MAJOR@
+#define Module1CTErrorFixes_VERSION_MINOR @Module1CTErrorFixes_VERSION_MINOR@
